@@ -1,3 +1,3 @@
-Welcome to the LaPrimaire wiki!
+# LaPrimaire.org #
 
-Ceci est un test
+Bienvenue sur la page collaborative (wiki) de LaPrimaire.org.
